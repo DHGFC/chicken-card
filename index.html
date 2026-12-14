@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>多國炸雞點卡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <div id="scene" class="scene" tabindex="0" aria-label="左右滑動或按左右方向鍵切換正反面">
+      <div id="card" class="card">
+
+        <section id="front" class="face front" aria-label="點卡正面">
+          <div class="strip">
+            <svg class="strip-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8l-4 4 4 4M17 8l4 4-4 4M3 12h18"/></svg>
+            <span class="strip-text">手指滑動・切換正反面</span>
+          </div>
+          <div class="main">
+            <header class="head">
+              <div>
+                <div class="caption">風味護照 FLAVOR PASSPORT</div>
+                <h1 class="title">多國炸雞點卡</h1>
+              </div>
+              <div class="slogan">
+                <div>馥載難逢</div>
+                <div>袋袋相香</div>
+              </div>
+            </header>
+            <div class="gold-line"></div>
+            <div id="grid" class="grid"></div>
+            <footer class="foot">
+              <span>卡號 No. <span id="cardNo">001</span></span>
+              <span id="expires">有效期限 ____ / ____ / ____ 止</span>
+            </footer>
+          </div>
+        </section>
+
+        <section id="back" class="face back" aria-label="點卡背面">
+          <div class="strip">
+            <svg class="strip-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8l-4 4 4 4M17 8l4 4-4 4M3 12h18"/></svg>
+            <span class="strip-text">手指滑動・切換正反面</span>
+          </div>
+          <div class="main">
+            <div class="back-top"></div>
+            <div class="green-line"></div>
+            <div class="back-body">
+              <div class="mascot-wrap">
+                <div class="mascot" aria-label="吉祥物預留位置">
+                  <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M16 28c2 4 6 6 8 6s6-2 8-6"/><circle cx="18" cy="20" r="1.4" class="dot"/><circle cx="30" cy="20" r="1.4" class="dot"/></svg>
+                  <div class="mascot-name">吉祥物</div>
+                  <div class="mascot-note">預留位置</div>
+                </div>
+              </div>
+              <div class="menu-wrap">
+                <a id="menuLink" class="qr" href="#" aria-label="開啟線上菜單" title="線上版:點此開啟線上菜單">
+                  <svg viewBox="0 0 48 48" aria-hidden="true">
+                    <rect x="6" y="6" width="14" height="14" class="line"/><rect x="10" y="10" width="6" height="6" class="fill"/>
+                    <rect x="28" y="6" width="14" height="14" class="line"/><rect x="32" y="10" width="6" height="6" class="fill"/>
+                    <rect x="6" y="28" width="14" height="14" class="line"/><rect x="10" y="32" width="6" height="6" class="fill"/>
+                    <rect x="28" y="28" width="6" height="6" class="fill"/><rect x="38" y="28" width="4" height="4" class="fill"/>
+                    <rect x="28" y="38" width="4" height="4" class="fill"/><rect x="36" y="36" width="6" height="6" class="fill"/>
+                  </svg>
+                </a>
+                <div class="menu-label">QR 菜單</div>
+              </div>
+            </div>
+            <div class="back-bottom"></div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="switch">
+      <button id="btnFront" type="button">正面</button>
+      <button id="btnBack" type="button">背面</button>
+    </div>
+    <p id="status" class="status" role="status"></p>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
