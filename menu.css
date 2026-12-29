@@ -1,0 +1,82 @@
+:root {
+  --red: #C23B2E;
+  --gold: #E0A21B;
+  --gold-light: #F4C95D;
+  --green: #4E7D3A;
+  --cream: #F7F0E0;
+  --ink: #2B2B2B;
+  --page: #E8E2D2;
+  --flag-blue: #1F2A8C;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Segoe UI", system-ui, sans-serif;
+}
+.menu { max-width: 480px; min-height: 100vh; margin: 0 auto; background: var(--page); }
+
+.mhead { background: var(--red); padding: 16px; display: flex; justify-content: space-between; align-items: center; }
+.mtitle { margin: 0; font-size: 26px; font-weight: 500; letter-spacing: 4px; line-height: 1.25; color: var(--cream); }
+.mslogan { text-align: right; font-size: 14px; letter-spacing: 2px; line-height: 1.4; color: var(--gold-light); }
+.gold-line { height: 5px; background: var(--gold); }
+
+.langbar { background: var(--cream); padding: 12px 14px 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.lang {
+  font: inherit; font-size: 14px; padding: 5px 14px; border-radius: 999px;
+  border: 1.5px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer;
+}
+.lang.on { background: var(--ink); color: var(--cream); font-weight: 500; }
+.lang:focus-visible, .about:focus-visible, .back:focus-visible, .tocard:focus-visible { outline: 3px solid var(--flag-blue); outline-offset: 2px; }
+
+.view { padding: 12px 14px 28px; }
+.list { display: flex; flex-direction: column; gap: 12px; }
+
+.dish, .hero {
+  background: var(--cream); border-radius: 12px; overflow: hidden; display: flex;
+  border: 0.5px solid rgba(0, 0, 0, 0.15);
+}
+.band { width: 8px; flex-shrink: 0; background: var(--band); }
+.dbody { flex: 1; min-width: 0; padding: 12px 14px; display: flex; gap: 12px; align-items: flex-start; }
+.hero .dbody { padding: 14px; }
+.ring {
+  width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%;
+  border: 2px dashed var(--ring); color: var(--dink);
+  display: flex; align-items: center; justify-content: center;
+}
+.ring svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.dtext { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.dname { margin: 0; font-size: 16px; font-weight: 500; line-height: 1.35; }
+.hero .dname { font-size: 18px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.tag { font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--tagbg); color: var(--tagfg); }
+.arow { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; margin-top: 8px; }
+.arow .allergen { flex: 1; min-width: 0; }
+.allergen { font-size: 13px; line-height: 1.5; }
+.allergen b { font-weight: 500; color: #7A1F16; }
+.about {
+  display: inline-flex; align-items: center; gap: 2px; flex-shrink: 0; text-decoration: none;
+  padding: 4px 8px 4px 12px; font-size: 13px; font-weight: 500;
+  color: var(--dink); border: 1.5px solid var(--ring); border-radius: 999px;
+}
+.about svg, .back svg, .tocard svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.about svg { width: 15px; height: 15px; }
+
+.note { font-size: 12px; color: #5A5A5A; line-height: 1.7; padding: 12px 2px 0; }
+.tocard {
+  display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; margin-top: 16px;
+  padding: 10px 14px; font-size: 15px; font-weight: 500; text-decoration: none;
+  color: var(--cream); background: var(--ink); border: 1.5px solid var(--ink); border-radius: 999px;
+}
+.tocard svg { width: 18px; height: 18px; }
+
+.back {
+  display: inline-flex; align-items: center; gap: 2px; margin-bottom: 12px; text-decoration: none;
+  padding: 4px 12px 4px 6px; font-size: 14px; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 999px;
+}
+.back svg { width: 16px; height: 16px; }
+.sect { font-size: 15px; font-weight: 500; margin: 16px 2px 8px; }
+.intro { margin: 0 2px; font-size: 15px; line-height: 1.85; }
+.ablock { margin: 16px 2px 0; padding-top: 12px; border-top: 1px solid rgba(0, 0, 0, 0.15); }
+.ablock .allergen { font-size: 15px; }
